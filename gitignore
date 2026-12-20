@@ -1,0 +1,9 @@
+client_secret.json
+*token*.json
+*secret*.json
+config.json
+.env
+clients/
+__pycache__/
+*.db
+*.sqlite*
